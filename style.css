@@ -1,0 +1,52 @@
+body{
+font-family: Arial;
+margin:0;
+background:#f4f4f4;
+text-align:center;
+}
+
+header{
+background:#111;
+color:white;
+padding:30px;
+}
+
+nav{
+background:#333;
+padding:10px;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+color:yellow;
+}
+
+.hero img{
+width:400px;
+margin-top:30px;
+border-radius:10px;
+}
+
+.info{
+padding:30px;
+}
+
+.harga{
+background:white;
+padding:20px;
+margin:20px;
+border-radius:10px;
+}
+
+footer{
+background:#111;
+color:white;
+padding:15px;
+margin-top:30px;
+}
